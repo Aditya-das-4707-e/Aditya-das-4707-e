@@ -89,17 +89,6 @@ I'm a DevOps engineer who loves solving infrastructure challenges through automa
 
 <div align="center">
 
-
-<p>
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Aditya-das-4707-e&theme=react-dark&hide_border=true&bg_color=0D1117&color=2F81F7&line=2F81F7&point=FFFFFF" alt="Contribution Graph" width="48%" />
-</p>
-
-</div>
-
----
-
-<div align="center">
-
 </div>
 
 ---
