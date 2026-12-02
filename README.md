@@ -2,9 +2,9 @@
   
 # Hi, I'm Aditya Das
 
-### Cloud Engineer | Devops Engineer
+### Backend Developer | Devops Engineer
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=28&pause=1000&color=2F81F7&center=true&vCenter=true&width=600&lines=Building+Linux+Tools;DevOps+%26+Cloud+Engineer;Continuous+Learner+%26+Problem+Solver" alt="Typing SVG" />
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=28&pause=1000&color=2F81F7&center=true&vCenter=true&width=600&lines=Building+Backend+and+Linux+Tools;Backend+Developer+%26+DevOps+Engineer;Continuous+Learner+%26+Problem+Solver" alt="Typing SVG" />
 
 </div>
 
